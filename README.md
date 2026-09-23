@@ -33,8 +33,8 @@ A deep learning project for image-based skin cancer classification with Grad-CAM
 
 ### 📚 Currently Improving
 
-- Python & Object-Oriented Programming
-- Backend System Design
+- Python & Object-Oriented Programming Fundemantals
+- Backend System Design Concepts
 - Data Structures & Algorithms
 - Database Design & Transactions
 - API Design
