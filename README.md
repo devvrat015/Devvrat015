@@ -1,6 +1,6 @@
 # Hi, I'm Devvrat 👋
 
-### Backend Developer | Python | Software Engineering
+### Software Engineer | Backend Development | Python 
 
 I’m a software developer focused on building **backend systems, APIs, and practical software projects** with Python.
 
