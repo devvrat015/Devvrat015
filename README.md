@@ -1,51 +1,33 @@
-# Hi, I'm Devvrat 👋
+<p>
+  <a href="https://github.com/devvrat015">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=devvrat015&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157376658%3Fu%3Dedbecd42ce2fc14bbc497b166183734910e29000%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=devvrat015&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F157376658%3Fu%3Dedbecd42ce2fc14bbc497b166183734910e29000%26v%3D4&amp;mode=light" alt="devvrat015 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-### Software Engineer | Backend Development | Python 
+<p>
+  <a href="https://github.com/devvrat015"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=devvrat015&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=devvrat015&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@devvrat015" height="32"></picture></a>
+  <a href="https://github.com/devvrat015/LC-AutoSync"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=devvrat015&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=LC-AutoSync&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=devvrat015&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=LC-AutoSync&amp;mode=light" alt="LC-AutoSync" height="32"></picture></a>
+  <a href="https://github.com/devvrat015?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=devvrat015&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=devvrat015&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-I’m a software developer focused on building **backend systems, APIs, and practical software projects** with Python.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=devvrat015&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=devvrat015&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-I enjoy understanding how systems work under the hood — from designing APIs and database transactions to handling concurrency, caching, authentication, and background processing.
+<p>
+  <a href="https://github.com/devvrat015/LC-AutoSync"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=0&amp;r=LC-AutoSync&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=0&amp;r=LC-AutoSync&amp;mode=light" alt="LC-AutoSync" width="49%"></picture></a>&nbsp;<a href="https://github.com/devvrat015/TicketVault-backend"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=1&amp;r=TicketVault-backend&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=1&amp;r=TicketVault-backend&amp;mode=light" alt="TicketVault-backend" width="49%"></picture></a>
+</p>
 
-### 🛠️ What I Work With
+<p>
+  <a href="https://github.com/devvrat015/DermAI"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=2&amp;r=DermAI&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=2&amp;r=DermAI&amp;mode=light" alt="DermAI" width="49%"></picture></a>&nbsp;<a href="https://github.com/devvrat015/Sorting-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=3&amp;r=Sorting-Visualizer&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=devvrat015&amp;skin=blueprint-cad&amp;i=3&amp;r=Sorting-Visualizer&amp;mode=light" alt="Sorting-Visualizer" width="49%"></picture></a>
+</p>
 
-#### Languages
-`Python` · `C++` · `SQL`
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=devvrat015&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=devvrat015&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-#### Backend
-`FastAPI` · `REST APIs` · `PostgreSQL` · `SQLAlchemy` · `Redis` · `Celery`
+<p>
+  <a href="https://github.com/devvrat015"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=devvrat015&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=devvrat015&amp;skin=blueprint-cad&amp;mode=light" alt="devvrat015's contribution space shooter" width="100%"></picture></a>
+</p>
 
-#### Tools & Technologies
-`Git & GitHub` · `Docker` · `GitHub Actions` · `WebSockets` · `Stripe API`
-
-#### AI / ML
-`Machine Learning` · `Deep Learning` · `Computer Vision` · `PyTorch`
-
-### 🚀 Featured Projects
-
-**TicketVault** — Event Ticketing Backend  
-A production-style ticket booking backend focused on reliable seat allocation, concurrency handling, payments, caching, and real-time updates.
-
-**LC-AutoSync** — LeetCode Solution Automation  
-A browser extension + FastAPI service that automatically sends accepted LeetCode solutions to GitHub, keeping solved problems organized in a structured repository without manually copying them.
-
-**DermAI** — Skin Cancer Classification  
-A deep learning project for image-based skin cancer classification with Grad-CAM visualization to understand which regions influence model predictions.
-
-### 📚 Currently Improving
-
-- Python & Object-Oriented Programming Fundamentals
-- Backend System Design Concepts
-- Data Structures & Algorithms
-- Database Design & Transactions
-- API Design
-- Machine Learning
-
-### 📫 Connect With Me
-
-- GitHub: [devvrat015](https://github.com/devvrat015)
-- LinkedIn: [Devvrat Kokane](https://www.linkedin.com/in/devvrat-kokane-05190a315/)
-- Email: [devvratkokane@gmail.com](devvratkokane@gmail.com)
-
----
-
-> **Build. Understand. Improve. Repeat.**
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=devvrat015">GitSkins</a></sub>
